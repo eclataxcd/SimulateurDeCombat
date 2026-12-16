@@ -1,4 +1,24 @@
-.changeColor {
-    background-color: rgb(121, 164, 202);
-    color: white;
+img {
+    height: 300px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.name {
+    font-size: xx-large;
+}
+
+.takeDamage {
+    filter: invert(10%) sepia(100%) saturate(6036%) hue-rotate(16deg) brightness(95%) contrast(114%) opacity(0.5);
 }
